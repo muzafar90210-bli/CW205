@@ -11,7 +11,12 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#1c2120">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%230f4c45'/%3E%3Cpath d='M8 48 L20 16 L32 48 M20 48 L32 16 L42 36 L48 16 L56 48' fill='none' stroke='%23c9a97a' stroke-width='3.5' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="styles.css">
+<script src="site.js" defer></script>
 </head>
 <body>
 
@@ -32,7 +37,7 @@
 
 <section class="hero" id="top">
   <div class="hero-text">
-    <h1 class="name"><span>Mothaffar</span> <span>Al‑Omarabi</span></h1>
+    <h1 class="name"><span class="line"><span>Mothaffar</span></span> <span class="line"><span>Al‑Omarabi</span></span></h1>
     <p class="role">PMO and operations manager for large-scale events in Riyadh</p>
     <p class="lede">I plan and run the operations behind national celebrations, heritage festivals and international sporting events: venues, vendors, crowds, safety and the people who make it all happen. I work with my teams on strategy, then let them own the problem-solving, which drives creativity and ownership.</p>
     <div class="actions">
@@ -53,6 +58,11 @@
     <p>Through my work with The Gathering and Allure Events, I’ve led operations on high-profile events across Riyadh, from Saudi Founding Day and Riyadh Season to the Riyadh Marathon and International Restoration Week. This site covers my key contributions, results, and the value I bring to every project.</p>
   </div>
 </section>
+
+<figure class="band">
+  <img src="images/founding-crew.jpg" alt="Aerial view of the full Saudi Founding Day crew gathered in the Memory of the Land plaza at night" loading="lazy">
+  <figcaption>The Saudi Founding Day 2025 crew, the night of the world’s largest Ardah.</figcaption>
+</figure>
 
 <section class="projects" id="projects" aria-labelledby="projects-h">
   <h2 id="projects-h" class="section-title">Projects</h2>
@@ -200,13 +210,11 @@
     <h2 id="founding-h">Saudi Founding Day</h2>
     <p class="case-sum">A national event marking three centuries of the Saudi state and celebrating its cultural heritage. 14,000 visitors, 30 vendors, and a Guinness World Record for the largest Ardah performance, with 633 performers.</p>
   </header>
-  <div class="mosaic m-c">
+  <div class="mosaic m-a">
     <img src="images/founding-guinness.jpg" alt="The team holding the Guinness World Records certificate at night, above a field of green lights" loading="lazy">
-    <img src="images/founding-crew.jpg" alt="Aerial view of the full event crew gathered in the Memory of the Land plaza" loading="lazy">
     <img src="images/founding-gate.jpg" alt="Visitors walking through the Dawn of Diriyah gate" loading="lazy">
     <img src="images/founding-ardah.jpg" alt="Performers in traditional dress during the Ardah" loading="lazy">
     <img src="images/founding-fireworks.jpg" alt="Fireworks over the site with fire trucks on standby" loading="lazy">
-    <img src="images/founding-reception.jpg" alt="The Memory of the Land reception structure in daylight" loading="lazy">
   </div>
   <div class="case-body">
     <div class="case-side">
@@ -370,7 +378,8 @@
     <p>From Saudi Founding Day to the Riyadh Marathon, I combine strategic thinking and hands-on operations to deliver high-impact events people remember. If you’re planning the next one, I’d like to hear about it.</p>
     <ul class="contact-list">
       <li><span>Email</span><a href="mailto:Muzafar.90210@gmail.com">Muzafar.90210@gmail.com</a></li>
-      <li><span>Phone</span><a href="tel:+966543616509">+966 54 361 6509</a></li>
+      <li><span>Phone</span><a href="tel:+966543643685">+966 54 364 3685</a></li>
+      <li><span>WhatsApp</span><a href="https://wa.me/966543643685" rel="noopener" target="_blank">Message on WhatsApp</a></li>
       <li><span>Based in</span>Riyadh, Saudi Arabia</li>
     </ul>
   </div>
@@ -380,6 +389,16 @@
 </section>
 
 </main>
+
+<dialog class="viewer" aria-label="Photo viewer">
+  <figure>
+    <img alt="">
+    <figcaption></figcaption>
+  </figure>
+  <button class="v-btn v-prev" type="button" aria-label="Previous photo">‹</button>
+  <button class="v-btn v-next" type="button" aria-label="Next photo">›</button>
+  <button class="v-close" type="button">Close</button>
+</dialog>
 
 <footer class="foot">
   <p>© 2026 Mothaffar Al-Omarabi</p>
